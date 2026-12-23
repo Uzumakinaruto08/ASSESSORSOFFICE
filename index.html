@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Office of the City Assessor — Season's Greetings 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            civic: {
+              navy: '#0b1d2e',
+              pine: '#0f3d2e',
+              gold: '#d4af37',
+              cream: '#f7f4ec',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Custom subtle animations for civic holiday polish */
+    @keyframes starPulse {
+      0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 10px rgba(250, 204, 21, 0.85));
+      }
+      50% {
+        transform: scale(1.08);
+        filter: drop-shadow(0 0 22px rgba(253, 224, 71, 1));
+      }
+    }
+
+    @keyframes ornamentTwinkle {
+      0%, 100% { opacity: 0.72; transform: scale(0.96); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    .star-glow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: starPulse 3.4s ease-in-out infinite;
+    }
+
+    .ornament-twinkle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ornamentTwinkle var(--dur, 2.8s) ease-in-out var(--delay, 0s) infinite;
+    }
+
+    .tree-float {
+      animation: floatSoft 6s ease-in-out infinite;
+    }
+
+    .greeting-fade {
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .greeting-fade.is-switching {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    /* Custom range slider for volume */
+    input[type="range"].gold-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.2);
+      outline: none;
+    }
+    input[type="range"].gold-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background: #eab308;
+      border: 2px solid #fef9c3;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(234, 179, 8, 0.6);
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      #snow-canvas,
+      .no-print {
+        display: none !important;
+      }
+      .print-card {
+        background: #ffffff !important;
+        border: 2px solid #b45309 !important;
+        box-shadow: none !important;
+        color: #0f172a !important;
+      }
+      #all-sections-modal.is-open {
+        position: static !important;
+        display: block !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-[#071524] via-[#0d2838] to-[#081d18] text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-amber-400/30 selection:text-amber-100">
+
+  <!-- Continuous Snowfall Canvas -->
+  <canvas id="snow-canvas" class="fixed inset-0 pointer-events-none z-10" aria-hidden="true"></canvas>
+
+  <!-- Subtle Radial Civic Glow -->
+  <div class="fixed inset-0 pointer-events-none z-0" aria-hidden="true">
+    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[420px] rounded-full bg-amber-500/10 blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-[500px] h-[360px] rounded-full bg-emerald-600/10 blur-3xl"></div>
+  </div>
+
+  <!-- Main Container -->
+  <div class="relative z-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+
+    <!-- Top Civic Header & Audio Bar -->
+    <header class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-6 border-b border-amber-300/20">
+      <div class="flex items-start sm:items-center gap-3.5">
+        <!-- Civic Crest Emblem -->
+        <div class="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-amber-300/20 to-emerald-500/20 border border-amber-300/40 flex items-center justify-center shadow-lg">
+          <svg class="w-7 h-7 sm:w-8 sm:h-8 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 11h6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-[11px] uppercase tracking-[0.22em] text-amber-300/90 font-semibold">
+              Season's Greetings <span id="year-display">2026</span>
+            </span>
+            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium bg-emerald-500/15 text-emerald-200 border border-emerald-400/30">
+              Public Service Tribute
+            </span>
+          </div>
+          <h1 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold tracking-wide text-white mt-0.5">
+            <span id="city-title-display">Office of the City Assessor</span>
+          </h1>
+          <p id="subtitle-display" class="text-xs sm:text-sm text-slate-300/90 mt-0.5">
+            2026 Holiday Greetings • Fair, Transparent &amp; Equitable Valuation
+          </p>
+        </div>
+      </div>
+
+      <!-- Synthesized Music Controls -->
+      <div class="no-print flex flex-wrap items-center gap-2.5 sm:gap-3 bg-slate-950/55 backdrop-blur-md border border-white/15 rounded-2xl px-3.5 py-2.5 shadow-xl">
+        <button
+          id="music-toggle-btn"
+          type="button"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 active:scale-[0.99] text-slate-950 font-semibold text-sm transition cursor-pointer shadow-md shadow-amber-500/20"
+          aria-pressed="false"
+        >
+          <svg id="music-icon-play" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5.14v14l11-7-11-7z" />
+          </svg>
+          <svg id="music-icon-pause" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+          </svg>
+          <span id="music-label">Play Carols</span>
+        </button>
+
+        <select
+          id="melody-select"
+          aria-label="Select holiday melody"
+          class="bg-slate-900/90 text-slate-100 text-xs sm:text-sm border border-white/15 rounded-xl px-2.5 py-2 focus:outline-none focus:ring-2 focus:ring-amber-400/60 cursor-pointer"
+        >
+          <option value="silentNight">Silent Night (Chimes)</option>
+          <option value="jingleBells">Jingle Bells (Music Box)</option>
+        </select>
+
+        <div class="flex items-center gap-2 pl-1">
+          <svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <input
+            id="volume-slider"
+            type="range"
+            min="0"
+            max="100"
+            value="35"
+            aria-label="Music volume"
+            class="gold-slider w-20 sm:w-24"
+          />
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Greeting Grid -->
+    <main class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
+
+      <!-- Left Column: Animated Christmas Tree -->
+      <section class="lg:col-span-5 flex flex-col items-center justify-center rounded-3xl bg-white/[0.04] backdrop-blur-md border border-white/10 p-6 sm:p-8 shadow-2xl print-card">
+        <div class="w-full flex items-center justify-between text-xs text-amber-200/80 mb-2">
+          <span class="uppercase tracking-widest font-medium">Civic Pine</span>
+          <button
+            id="twinkle-toggle-btn"
+            type="button"
+            class="no-print px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/15 text-slate-100 transition cursor-pointer"
+          >
+            Lights: On
+          </button>
+        </div>
+
+        <div class="tree-float w-full max-w-[310px] aspect-[3/4] flex items-center justify-center">
+          <svg id="christmas-tree-svg" viewBox="0 0 300 400" class="w-full h-full overflow-visible" role="img" aria-label="Animated Christmas tree with glowing star, garlands, and twinkling ornaments">
+            <defs>
+              <linearGradient id="pineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#1b6b4c" />
+                <stop offset="55%" stop-color="#114b35" />
+                <stop offset="100%" stop-color="#092c1f" />
+              </linearGradient>
+              <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#4a2c18" />
+                <stop offset="50%" stop-color="#754829" />
+                <stop offset="100%" stop-color="#3a2112" />
+              </linearGradient>
+              <linearGradient id="planterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1e3a5f" />
+                <stop offset="100%" stop-color="#0d1b2a" />
+              </linearGradient>
+              <radialGradient id="starGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fef9c3" />
+                <stop offset="55%" stop-color="#facc15" />
+                <stop offset="100%" stop-color="#ca8a04" />
+              </radialGradient>
+              <radialGradient id="treeAura" cx="50%" cy="55%" r="50%">
+                <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22" />
+                <stop offset="70%" stop-color="#10b981" stop-opacity="0.06" />
+                <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <!-- Soft Aura Behind Tree -->
+            <ellipse cx="150" cy="215" rx="135" ry="165" fill="url(#treeAura)" />
+
+            <!-- Civic Planter / Stand -->
+            <rect x="128" y="325" width="44" height="32" rx="4" fill="url(#trunkGrad)" />
+            <path d="M98 354 L202 354 L190 388 Q188 394 181 394 L119 394 Q112 394 110 388 Z" fill="url(#planterGrad)" stroke="#d4af37" stroke-width="2" />
+            <rect x="118" y="366" width="64" height="16" rx="3" fill="#0b1622" stroke="#d4af37" stroke-opacity="0.6" stroke-width="1" />
+            <text x="150" y="377" text-anchor="middle" fill="#f3d57a" font-size="8.5" font-weight="600" letter-spacing="1.6">2026</text>
+
+            <!-- Tree Tiers (Bottom to Top) -->
+            <path d="M150 185 L42 332 Q150 350 258 332 Z" fill="url(#pineGrad)" stroke="#2b8a63" stroke-opacity="0.35" stroke-width="1.5" />
+            <path d="M150 120 L62 252 Q150 268 238 252 Z" fill="url(#pineGrad)" stroke="#2b8a63" stroke-opacity="0.35" stroke-width="1.5" />
+            <path d="M150 56 L86 172 Q150 186 214 172 Z" fill="url(#pineGrad)" stroke="#2b8a63" stroke-opacity="0.35" stroke-width="1.5" />
+
+            <!-- Subtle Snow Dusting on Boughs -->
+            <path d="M92 162 Q150 176 208 162" fill="none" stroke="#f8fafc" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round" />
+            <path d="M68 242 Q150 258 232 242" fill="none" stroke="#f8fafc" stroke-opacity="0.42" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M48 322 Q150 340 252 322" fill="none" stroke="#f8fafc" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round" />
+
+            <!-- Golden Garlands -->
+            <path d="M106 144 Q150 162 194 144" fill="none" stroke="#facc15" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.85" />
+            <path d="M80 222 Q150 245 220 222" fill="none" stroke="#facc15" stroke-width="2.5" stroke-dasharray="7 5" opacity="0.85" />
+            <path d="M62 302 Q150 328 238 302" fill="none" stroke="#facc15" stroke-width="2.8" stroke-dasharray="8 5" opacity="0.85" />
+
+            <!-- Twinkling Ornaments Group (Populated cleanly via JS for balanced spacing) -->
+            <g id="ornaments-layer"></g>
+
+            <!-- Festive Gift Boxes Under the Tree -->
+            <g id="gifts-layer" aria-hidden="true">
+              <!-- Left Red Gift -->
+              <rect x="38" y="346" width="38" height="32" rx="3" fill="#b91c1c" stroke="#fef08a" stroke-width="1" />
+              <rect x="54" y="346" width="6" height="32" fill="#facc15" />
+              <rect x="38" y="359" width="38" height="5" fill="#facc15" />
+              <path d="M57 346 C49 336, 44 344, 57 346 C70 344, 65 336, 57 346" fill="none" stroke="#fde047" stroke-width="2" />
+              <!-- Right Emerald Gift -->
+              <rect x="224" y="342" width="42" height="36" rx="3" fill="#047857" stroke="#fde68a" stroke-width="1" />
+              <rect x="242" y="342" width="6" height="36" fill="#f59e0b" />
+              <rect x="224" y="357" width="42" height="5" fill="#f59e0b" />
+              <path d="M245 342 C236 331, 232 340, 245 342 C258 340, 254 331, 245 342" fill="none" stroke="#fcd34d" stroke-width="2" />
+              <!-- Small Front Gold Gift -->
+              <rect x="78" y="358" width="26" height="22" rx="2.5" fill="#1d4ed8" stroke="#fef08a" stroke-width="1" />
+              <rect x="89" y="358" width="4" height="22" fill="#fef08a" />
+              <rect x="78" y="367" width="26" height="4" fill="#fef08a" />
+            </g>
+
+            <!-- Glowing Star Topper -->
+            <g class="star-glow">
+              <polygon
+                points="150,12 160,36 186,38 166,54 172,80 150,66 128,80 134,54 114,38 140,36"
+                fill="url(#starGrad)"
+                stroke="#fef08a"
+                stroke-width="1.5"
+              />
+              <circle cx="150" cy="48" r="5" fill="#ffffff" opacity="0.85" />
+            </g>
+          </svg>
+        </div>
+
+        <p class="text-center text-xs text-slate-300/80 mt-2">
+          May the warmth of the season illuminate every home and community we serve.
+        </p>
+      </section>
+
+      <!-- Right Column: Curated Public Service Holiday Quotes & Actions -->
+      <section class="lg:col-span-7 flex flex-col gap-5">
+        <div class="rounded-3xl bg-white/[0.05] backdrop-blur-md border border-amber-300/25 p-6 sm:p-8 lg:p-10 shadow-2xl print-card">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-amber-300 font-semibold">
+              <span class="w-2 h-2 rounded-full bg-amber-300 animate-pulse"></span>
+              <span id="section-badge">Records Section</span>
+            </span>
+            <span id="quote-counter" class="text-xs font-medium text-slate-300 bg-white/10 px-3 py-1 rounded-full">
+              1 / 8
+            </span>
+          </div>
+
+          <!-- Interactive 8 Section Selector Pills -->
+          <div id="section-pills" class="no-print flex flex-wrap gap-1.5 sm:gap-2 mb-5" role="tablist" aria-label="Select Office Section">
+            <!-- Populated dynamically via JS -->
+          </div>
+
+          <blockquote id="greeting-body" class="greeting-fade min-h-[168px] sm:min-h-[150px] flex flex-col justify-center">
+            <p id="quote-text" class="font-serif italic text-2xl sm:text-3xl lg:text-[2.05rem] leading-snug text-white">
+              “Every archived document and property record you safeguard preserves our city’s history and trust. Wishing the Records Section a peaceful, joyful Christmas and an orderly, blessed New Year!”
+            </p>
+            <footer class="mt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-t border-white/10 pt-4">
+              <div>
+                <div id="quote-author" class="text-sm sm:text-base font-semibold text-amber-200">
+                  Records Section
+                </div>
+                <div id="quote-category" class="text-xs text-slate-400">
+                  Stewards of Accuracy &amp; Institutional Memory
+                </div>
+              </div>
+              <div class="text-xs text-emerald-300/90 font-medium">
+                Peace • Integrity • Prosperity
+              </div>
+            </footer>
+          </blockquote>
+
+          <!-- Quote Navigation Controls -->
+          <div class="no-print mt-6 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+              <button
+                id="prev-quote-btn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-medium transition cursor-pointer"
+                aria-label="Previous holiday quote"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Previous
+              </button>
+              <button
+                id="next-quote-btn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-medium transition cursor-pointer"
+                aria-label="Next holiday quote"
+              >
+                Next
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button
+                id="auto-rotate-btn"
+                type="button"
+                class="px-3.5 py-2.5 rounded-xl border border-amber-300/35 bg-amber-400/10 hover:bg-amber-400/20 text-amber-200 text-xs sm:text-sm font-medium transition cursor-pointer"
+                aria-pressed="true"
+              >
+                Auto-Rotate: On
+              </button>
+              <button
+                id="copy-greeting-btn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/35 text-emerald-100 text-xs sm:text-sm font-medium transition cursor-pointer"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" />
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+                </svg>
+                <span id="copy-label">Copy Greeting</span>
+              </button>
+              <button
+                id="print-btn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-medium transition cursor-pointer"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Print
+              </button>
+              <button
+                id="all-sections-btn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-300/40 text-amber-100 text-xs sm:text-sm font-medium transition cursor-pointer"
+              >
+                All Sections
+              </button>
+            </div>
+          </div>
+
+          <!-- Toast / Inline Feedback Banner (replaces alert) -->
+          <div id="status-banner" class="hidden mt-4 px-4 py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-100 text-xs sm:text-sm"></div>
+        </div>
+
+        <!-- Optional Civic Branding Customizer -->
+        <details class="no-print rounded-2xl bg-slate-950/50 border border-white/10 p-4 sm:p-5">
+          <summary class="text-sm font-semibold text-amber-200 cursor-pointer select-none flex items-center justify-between">
+            <span>Customize Office Name, Subtitle &amp; Year</span>
+            <span class="text-xs text-slate-400 font-normal">Optional</span>
+          </summary>
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-3">
+              <label for="city-title-input" class="block text-xs text-slate-300 mb-1">Office / City Title</label>
+              <input
+                id="city-title-input"
+                type="text"
+                value="Office of the City Assessor"
+                class="w-full rounded-xl bg-slate-900 border border-white/15 px-3 py-2 text-sm text-white focus:outline-none focus:ring-2 focus:ring-amber-400/60"
+              />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="subtitle-input" class="block text-xs text-slate-300 mb-1">Subtitle</label>
+              <input
+                id="subtitle-input"
+                type="text"
+                value="2026 Holiday Greetings • Fair, Transparent & Equitable Valuation"
+                class="w-full rounded-xl bg-slate-900 border border-white/15 px-3 py-2 text-sm text-white focus:outline-none focus:ring-2 focus:ring-amber-400/60"
+              />
+            </div>
+            <div>
+              <label for="year-input" class="block text-xs text-slate-300 mb-1">Year</label>
+              <input
+                id="year-input"
+                type="text"
+                value="2026"
+                maxlength="9"
+                class="w-full rounded-xl bg-slate-900 border border-white/15 px-3 py-2 text-sm text-white focus:outline-none focus:ring-2 focus:ring-amber-400/60"
+              />
+            </div>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <!-- All Sections Poster / Modal View -->
+    <div id="all-sections-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-md p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="w-full max-w-5xl rounded-3xl bg-[#0a1d2c] border border-amber-300/30 shadow-2xl p-6 sm:p-8 my-auto print-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] text-amber-300 font-semibold">Season's Greetings Poster</p>
+            <h2 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">All 8 Sections — Holiday Tribute</h2>
+          </div>
+          <div class="no-print flex items-center gap-2">
+            <button id="modal-print-btn" type="button" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-semibold transition cursor-pointer">
+              Print Poster
+            </button>
+            <button id="close-modal-btn" type="button" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-medium transition cursor-pointer">
+              Close
+            </button>
+          </div>
+        </div>
+        <div id="all-sections-grid" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-10 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+      <p>Warmest wishes for a blessed Christmas and a prosperous New Year from the Office of the City Assessor.</p>
+      <p>Synthesized Chimes • Accessible Civic Card</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ==========================================
+      // 1. Curated Holiday Quotes (8 Exact Sections)
+      // ==========================================
+      const QUOTES = [
+        {
+          short: 'Records',
+          section: 'Records Section',
+          text: 'Every archived document and property record you safeguard preserves our city’s history and trust. Wishing the Records Section a peaceful, joyful Christmas and an orderly, blessed New Year!',
+          author: 'Records Section',
+          category: 'Stewards of Accuracy & Institutional Memory',
+        },
+        {
+          short: 'Frontline',
+          section: 'Frontline Section',
+          text: 'Your warm smiles, patience, and gracious assistance are the first gift every taxpayer receives. May the Frontline Section be blessed with joy, rest, and endless appreciation this Christmas!',
+          author: 'Frontline Section',
+          category: 'The Heart & Welcome of Public Service',
+        },
+        {
+          short: 'Tax Mapping',
+          section: 'Tax Mapping Section',
+          text: 'With every parcel plotted and boundary verified, you chart the clear path to our city’s progress. Wishing the Tax Mapping Section a Merry Christmas filled with peace and new horizons!',
+          author: 'Tax Mapping Section',
+          category: 'Precision, Clarity & Geographic Stewardship',
+        },
+        {
+          short: 'Transfer',
+          section: 'Transfer Section',
+          text: 'Behind every ownership transfer is a family’s milestone and a new chapter. Thank you for making every transition seamless—may the Transfer Section enjoy a bright, heartwarming Christmas!',
+          author: 'Transfer Section',
+          category: 'Guiding Milestones with Care & Integrity',
+        },
+        {
+          short: 'IT',
+          section: 'IT Section',
+          text: 'You keep our systems connected, secure, and moving forward through every season. Wishing the IT Section zero downtime, pure holiday cheer, and an innovative, prosperous New Year!',
+          author: 'IT Section',
+          category: 'Digital Innovation & Reliable Connectivity',
+        },
+        {
+          short: 'RPVARA',
+          section: 'RPVARA Section',
+          text: 'Championing fairness, transparency, and modern valuation standards takes vision and dedication. Wishing the RPVARA Section a triumphant, restful Christmas and a fulfilling year ahead!',
+          author: 'RPVARA Section',
+          category: 'Advancing Fair & Modern Valuation Reform',
+        },
+        {
+          short: 'Appraisal',
+          section: 'Appraisal Section',
+          text: 'Fair and equitable valuation builds the foundation of a thriving city. Wishing the Appraisal Section a season rich in warmth, gratitude, and well-deserved celebration with loved ones!',
+          author: 'Appraisal Section',
+          category: 'Fairness, Objectivity & Civic Excellence',
+        },
+        {
+          short: 'Admin',
+          section: 'Admin Section',
+          text: 'Your steady leadership, seamless coordination, and dedicated behind-the-scenes support keep every corner of our office running in harmony. Wishing the Admin Section a joyful, restful Christmas and a blessed, thriving New Year!',
+          author: 'Admin Section',
+          category: 'Leadership, Coordination & Dedicated Office Support',
+        },
+      ];
+
+      let quoteIndex = 0;
+      let autoRotate = true;
+      let rotateTimer = null;
+
+      const sectionBadgeEl = document.getElementById('section-badge');
+      const sectionPillsEl = document.getElementById('section-pills');
+      const greetingBodyEl = document.getElementById('greeting-body');
+      const quoteTextEl = document.getElementById('quote-text');
+      const quoteAuthorEl = document.getElementById('quote-author');
+      const quoteCategoryEl = document.getElementById('quote-category');
+      const quoteCounterEl = document.getElementById('quote-counter');
+      const autoRotateBtn = document.getElementById('auto-rotate-btn');
+      const statusBanner = document.getElementById('status-banner');
+      const allSectionsModal = document.getElementById('all-sections-modal');
+      const allSectionsGrid = document.getElementById('all-sections-grid');
+
+      function showBanner(message) {
+        statusBanner.textContent = message;
+        statusBanner.classList.remove('hidden');
+        clearTimeout(showBanner._t);
+        showBanner._t = setTimeout(() => {
+          statusBanner.classList.add('hidden');
+        }, 3200);
+      }
+
+      function buildSectionPills() {
+        sectionPillsEl.innerHTML = '';
+        QUOTES.forEach((q, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.role = 'tab';
+          btn.textContent = q.short;
+          btn.dataset.index = String(idx);
+          btn.className =
+            'px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-medium transition cursor-pointer border ' +
+            (idx === quoteIndex
+              ? 'bg-amber-400 text-slate-950 border-amber-300 shadow-sm'
+              : 'bg-white/5 hover:bg-white/15 text-slate-200 border-white/10');
+          btn.setAttribute('aria-selected', String(idx === quoteIndex));
+          btn.addEventListener('click', () => {
+            if (quoteIndex !== idx) {
+              quoteIndex = idx;
+              renderQuote(true);
+              startAutoRotate();
+            }
+          });
+          sectionPillsEl.appendChild(btn);
+        });
+      }
+
+      function buildAllSectionsGrid() {
+        allSectionsGrid.innerHTML = '';
+        QUOTES.forEach((q, idx) => {
+          const card = document.createElement('article');
+          card.className =
+            'rounded-2xl bg-white/[0.04] border border-amber-300/20 p-5 flex flex-col justify-between';
+          card.innerHTML = `
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs uppercase tracking-widest text-amber-300 font-semibold">${q.section}</span>
+                <span class="text-[11px] text-slate-400">#${idx + 1}</span>
+              </div>
+              <p class="font-serif italic text-lg leading-snug text-white">“${q.text}”</p>
+            </div>
+            <p class="text-xs text-emerald-300/85 mt-3 pt-2 border-t border-white/10">${q.category}</p>
+          `;
+          allSectionsGrid.appendChild(card);
+        });
+      }
+
+      function renderQuote(animate = false) {
+        const applyContent = () => {
+          const q = QUOTES[quoteIndex];
+          sectionBadgeEl.textContent = q.section;
+          quoteTextEl.textContent = `“${q.text}”`;
+          quoteAuthorEl.textContent = q.author;
+          quoteCategoryEl.textContent = q.category;
+          quoteCounterEl.textContent = `${quoteIndex + 1} / ${QUOTES.length}`;
+          buildSectionPills();
+        };
+
+        if (animate) {
+          greetingBodyEl.classList.add('is-switching');
+          setTimeout(() => {
+            applyContent();
+            greetingBodyEl.classList.remove('is-switching');
+          }, 180);
+        } else {
+          applyContent();
+        }
+      }
+
+      function nextQuote() {
+        quoteIndex = (quoteIndex + 1) % QUOTES.length;
+        renderQuote(true);
+      }
+
+      function prevQuote() {
+        quoteIndex = (quoteIndex - 1 + QUOTES.length) % QUOTES.length;
+        renderQuote(true);
+      }
+
+      function startAutoRotate() {
+        stopAutoRotate();
+        if (autoRotate) {
+          rotateTimer = setInterval(nextQuote, 7500);
+        }
+      }
+
+      function stopAutoRotate() {
+        if (rotateTimer) {
+          clearInterval(rotateTimer);
+          rotateTimer = null;
+        }
+      }
+
+      document.getElementById('next-quote-btn').addEventListener('click', () => {
+        nextQuote();
+        startAutoRotate();
+      });
+
+      document.getElementById('prev-quote-btn').addEventListener('click', () => {
+        prevQuote();
+        startAutoRotate();
+      });
+
+      autoRotateBtn.addEventListener('click', () => {
+        autoRotate = !autoRotate;
+        autoRotateBtn.setAttribute('aria-pressed', String(autoRotate));
+        autoRotateBtn.textContent = `Auto-Rotate: ${autoRotate ? 'On' : 'Off'}`;
+        startAutoRotate();
+      });
+
+      // ==========================================
+      // 2. Populate SVG Tree Ornaments & Lights
+      // ==========================================
+      const ornamentsLayer = document.getElementById('ornaments-layer');
+      const ORNAMENTS = [
+        { cx: 132, cy: 112, r: 6.5, color: '#ef4444', dur: '2.6s', delay: '0.1s' },
+        { cx: 170, cy: 128, r: 6, color: '#facc15', dur: '3.2s', delay: '0.6s' },
+        { cx: 112, cy: 158, r: 7, color: '#38bdf8', dur: '2.9s', delay: '1.1s' },
+        { cx: 152, cy: 164, r: 6.5, color: '#f87171', dur: '2.4s', delay: '0.3s' },
+        { cx: 188, cy: 160, r: 6.5, color: '#fbbf24', dur: '3.5s', delay: '0.9s' },
+        { cx: 96, cy: 214, r: 7.5, color: '#fbbf24', dur: '3.1s', delay: '0.4s' },
+        { cx: 136, cy: 205, r: 6.5, color: '#f43f5e', dur: '2.7s', delay: '1.4s' },
+        { cx: 174, cy: 218, r: 7.5, color: '#60a5fa', dur: '3.4s', delay: '0.2s' },
+        { cx: 210, cy: 226, r: 7, color: '#ef4444', dur: '2.5s', delay: '0.8s' },
+        { cx: 78, cy: 288, r: 8, color: '#ef4444', dur: '3.0s', delay: '0.5s' },
+        { cx: 118, cy: 278, r: 7, color: '#facc15', dur: '2.8s', delay: '1.2s' },
+        { cx: 156, cy: 294, r: 8, color: '#38bdf8', dur: '3.6s', delay: '0.7s' },
+        { cx: 196, cy: 284, r: 7.5, color: '#fbbf24', dur: '2.6s', delay: '1.5s' },
+        { cx: 230, cy: 304, r: 7.5, color: '#f43f5e', dur: '3.2s', delay: '0.15s' },
+      ];
+
+      function buildOrnaments() {
+        ornamentsLayer.innerHTML = '';
+        ORNAMENTS.forEach((o) => {
+          const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+          g.classList.add('ornament-twinkle');
+          g.style.setProperty('--dur', o.dur);
+          g.style.setProperty('--delay', o.delay);
+
+          const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          circle.setAttribute('cx', o.cx);
+          circle.setAttribute('cy', o.cy);
+          circle.setAttribute('r', o.r);
+          circle.setAttribute('fill', o.color);
+          circle.setAttribute('stroke', '#fef9c3');
+          circle.setAttribute('stroke-width', '1');
+
+          const highlight = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          highlight.setAttribute('cx', o.cx - o.r * 0.3);
+          highlight.setAttribute('cy', o.cy - o.r * 0.3);
+          highlight.setAttribute('r', Math.max(1.5, o.r * 0.28));
+          highlight.setAttribute('fill', '#ffffff');
+          highlight.setAttribute('opacity', '0.8');
+
+          g.appendChild(circle);
+          g.appendChild(highlight);
+          ornamentsLayer.appendChild(g);
+        });
+      }
+
+      let lightsOn = true;
+      const twinkleToggleBtn = document.getElementById('twinkle-toggle-btn');
+      twinkleToggleBtn.addEventListener('click', () => {
+        lightsOn = !lightsOn;
+        ornamentsLayer.style.opacity = lightsOn ? '1' : '0.2';
+        twinkleToggleBtn.textContent = `Lights: ${lightsOn ? 'On' : 'Dim'}`;
+      });
+
+      // ==========================================
+      // 3. Continuous Snowfall Canvas
+      // ==========================================
+      const canvas = document.getElementById('snow-canvas');
+      const ctx = canvas.getContext('2d');
+      let flakes = [];
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        const targetCount = Math.min(130, Math.max(45, Math.floor(window.innerWidth / 12)));
+        if (flakes.length === 0) {
+          flakes = Array.from({ length: targetCount }, () => createFlake(true));
+        } else if (flakes.length < targetCount) {
+          while (flakes.length < targetCount) flakes.push(createFlake(true));
+        } else if (flakes.length > targetCount) {
+          flakes.length = targetCount;
+        }
+      }
+
+      function createFlake(randomY = false) {
+        return {
+          x: Math.random() * window.innerWidth,
+          y: randomY ? Math.random() * window.innerHeight : -12,
+          r: 1.2 + Math.random() * 2.8,
+          speedY: 0.55 + Math.random() * 1.15,
+          drift: (Math.random() - 0.5) * 0.6,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.35 + Math.random() * 0.55,
+        };
+      }
+
+      function animateSnow() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let i = 0; i < flakes.length; i++) {
+          const f = flakes[i];
+          f.phase += 0.015;
+          f.y += f.speedY;
+          f.x += f.drift + Math.sin(f.phase) * 0.35;
+
+          if (f.y > canvas.height + 14) {
+            flakes[i] = createFlake(false);
+            continue;
+          }
+          if (f.x > canvas.width + 14) f.x = -14;
+          if (f.x < -14) f.x = canvas.width + 14;
+
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(248, 250, 252, ${f.alpha})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(animateSnow);
+      }
+
+      // ==========================================
+      // 4. Web Audio API Music-Box Synthesizer
+      // ==========================================
+      const MELODIES = {
+        // Frequencies in Hz + beat durations (quarter-note units)
+        silentNight: [
+          [392.0, 1.5], [440.0, 0.5], [392.0, 1.0], [329.63, 3.0],
+          [392.0, 1.5], [440.0, 0.5], [392.0, 1.0], [329.63, 3.0],
+          [587.33, 2.0], [587.33, 1.0], [493.88, 3.0],
+          [523.25, 2.0], [523.25, 1.0], [392.0, 3.0],
+          [440.0, 2.0], [440.0, 1.0], [523.25, 1.5], [493.88, 0.5], [440.0, 1.0],
+          [392.0, 1.5], [440.0, 0.5], [392.0, 1.0], [329.63, 3.0],
+        ],
+        jingleBells: [
+          [329.63, 1], [329.63, 1], [329.63, 2],
+          [329.63, 1], [329.63, 1], [329.63, 2],
+          [329.63, 1], [392.0, 1], [261.63, 1.5], [293.66, 0.5], [329.63, 4],
+          [349.23, 1], [349.23, 1], [349.23, 1.5], [349.23, 0.5],
+          [349.23, 1], [329.63, 1], [329.63, 1], [329.63, 0.5], [329.63, 0.5],
+          [392.0, 1], [392.0, 1], [349.23, 1], [293.66, 1], [261.63, 4],
+        ],
+      };
+
+      let audioCtx = null;
+      let masterGain = null;
+      let isPlaying = false;
+      let noteTimer = null;
+      let noteIndex = 0;
+
+      const musicToggleBtn = document.getElementById('music-toggle-btn');
+      const musicLabel = document.getElementById('music-label');
+      const iconPlay = document.getElementById('music-icon-play');
+      const iconPause = document.getElementById('music-icon-pause');
+      const melodySelect = document.getElementById('melody-select');
+      const volumeSlider = document.getElementById('volume-slider');
+
+      function ensureAudioContext() {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return false;
+        if (!audioCtx) {
+          audioCtx = new AudioContextClass();
+          masterGain = audioCtx.createGain();
+          masterGain.gain.value = (Number(volumeSlider.value) / 100) * 0.25;
+          masterGain.connect(audioCtx.destination);
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        return true;
+      }
+
+      function playChimeNote(freq, durationSec) {
+        if (!audioCtx || !masterGain || !isPlaying) return;
+        const now = audioCtx.currentTime;
+
+        const osc = audioCtx.createOscillator();
+        const overtone = audioCtx.createOscillator();
+        const noteGain = audioCtx.createGain();
+
+        // Warm music-box / celesta tone
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        overtone.type = 'triangle';
+        overtone.frequency.setValueAtTime(freq * 2, now);
+
+        const overtoneGain = audioCtx.createGain();
+        overtoneGain.gain.setValueAtTime(0.18, now);
+        overtoneGain.gain.exponentialRampToValueAtTime(0.001, now + Math.min(durationSec * 0.6, 0.4));
+
+        noteGain.gain.setValueAtTime(0.001, now);
+        noteGain.gain.linearRampToValueAtTime(0.9, now + 0.025);
+        noteGain.gain.exponentialRampToValueAtTime(0.001, now + Math.max(durationSec * 1.15, 0.6));
+
+        osc.connect(noteGain);
+        overtone.connect(overtoneGain);
+        overtoneGain.connect(noteGain);
+        noteGain.connect(masterGain);
+
+        osc.start(now);
+        overtone.start(now);
+        osc.stop(now + Math.max(durationSec * 1.25, 0.7));
+        overtone.stop(now + Math.max(durationSec * 1.25, 0.7));
+      }
+
+      function scheduleNextNote() {
+        if (!isPlaying) return;
+        const key = melodySelect.value in MELODIES ? melodySelect.value : 'silentNight';
+        const track = MELODIES[key];
+        const [freq, beats] = track[noteIndex % track.length];
+        const tempoMs = key === 'jingleBells' ? 310 : 480;
+        const durationSec = (beats * tempoMs) / 1000;
+
+        playChimeNote(freq, durationSec);
+        noteIndex = (noteIndex + 1) % track.length;
+        noteTimer = setTimeout(scheduleNextNote, beats * tempoMs);
+      }
+
+      function startMusic() {
+        try {
+          if (!ensureAudioContext()) {
+            showBanner('Web Audio is not supported in this browser.');
+            return;
+          }
+          isPlaying = true;
+          musicToggleBtn.setAttribute('aria-pressed', 'true');
+          musicLabel.textContent = 'Pause Carols';
+          iconPlay.classList.add('hidden');
+          iconPause.classList.remove('hidden');
+          scheduleNextNote();
+        } catch (err) {
+          showBanner('Unable to start audio playback.');
+        }
+      }
+
+      function stopMusic() {
+        isPlaying = false;
+        clearTimeout(noteTimer);
+        noteTimer = null;
+        musicToggleBtn.setAttribute('aria-pressed', 'false');
+        musicLabel.textContent = 'Play Carols';
+        iconPlay.classList.remove('hidden');
+        iconPause.classList.add('hidden');
+      }
+
+      musicToggleBtn.addEventListener('click', () => {
+        if (isPlaying) stopMusic();
+        else startMusic();
+      });
+
+      melodySelect.addEventListener('change', () => {
+        noteIndex = 0;
+        if (isPlaying) {
+          clearTimeout(noteTimer);
+          scheduleNextNote();
+        }
+      });
+
+      volumeSlider.addEventListener('input', () => {
+        if (masterGain && audioCtx) {
+          masterGain.gain.setTargetAtTime(
+            (Number(volumeSlider.value) / 100) * 0.25,
+            audioCtx.currentTime,
+            0.04
+          );
+        }
+      });
+
+      // ==========================================
+      // 5. Branding Inputs, Copy & Print
+      // ==========================================
+      const cityTitleInput = document.getElementById('city-title-input');
+      const cityTitleDisplay = document.getElementById('city-title-display');
+      const subtitleInput = document.getElementById('subtitle-input');
+      const yearInput = document.getElementById('year-input');
+      const subtitleDisplay = document.getElementById('subtitle-display');
+      const yearDisplay = document.getElementById('year-display');
+
+      cityTitleInput.addEventListener('input', () => {
+        cityTitleDisplay.textContent =
+          cityTitleInput.value.trim() || 'Office of the City Assessor';
+      });
+
+      subtitleInput.addEventListener('input', () => {
+        subtitleDisplay.textContent =
+          subtitleInput.value.trim() || '2026 Holiday Greetings • Fair, Transparent & Equitable Valuation';
+      });
+
+      yearInput.addEventListener('input', () => {
+        yearDisplay.textContent = yearInput.value.trim() || '2026';
+      });
+
+      document.getElementById('copy-greeting-btn').addEventListener('click', () => {
+        const q = QUOTES[quoteIndex];
+        const year = yearDisplay.textContent.trim();
+        const title = cityTitleDisplay.textContent.trim();
+        const sub = subtitleDisplay.textContent.trim();
+        const text =
+          `${title} — Season's Greetings ${year}\n` +
+          `${sub}\n\n` +
+          `[${q.section}]\n` +
+          `“${q.text}”`;
+
+        try {
+          const temp = document.createElement('textarea');
+          temp.value = text;
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'absolute';
+          temp.style.left = '-9999px';
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+          showBanner(`Copied ${q.section} greeting to clipboard.`);
+        } catch (err) {
+          showBanner('Could not copy greeting automatically.');
+        }
+      });
+
+      document.getElementById('print-btn').addEventListener('click', () => {
+        window.print();
+      });
+
+      document.getElementById('all-sections-btn').addEventListener('click', () => {
+        buildAllSectionsGrid();
+        allSectionsModal.classList.remove('hidden');
+        allSectionsModal.classList.add('flex', 'is-open');
+      });
+
+      document.getElementById('close-modal-btn').addEventListener('click', () => {
+        allSectionsModal.classList.add('hidden');
+        allSectionsModal.classList.remove('flex', 'is-open');
+      });
+
+      document.getElementById('modal-print-btn').addEventListener('click', () => {
+        window.print();
+      });
+
+      allSectionsModal.addEventListener('click', (e) => {
+        if (e.target === allSectionsModal) {
+          allSectionsModal.classList.add('hidden');
+          allSectionsModal.classList.remove('flex', 'is-open');
+        }
+      });
+
+      // Initialize
+      buildOrnaments();
+      renderQuote(false);
+      startAutoRotate();
+      resizeCanvas();
+      animateSnow();
+      window.addEventListener('resize', resizeCanvas);
+    })();
+  </script>
+</body>
+</html>
